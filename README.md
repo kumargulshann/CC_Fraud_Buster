@@ -1,5 +1,5 @@
 # Fraudbuster-project
-Fraud Buster - Fraud Detection in Financial Transactions , Summer Project, FAC, IITK.
+Fraud Buster - Fraud Detection in Financial Transactions
 # Credit Card Fraud Detection
 
 This project focuses on detecting fraudulent credit card transactions using a highly imbalanced dataset. The notebook covers a complete machine learning workflow, including exploratory data analysis, data preprocessing, handling class imbalance with SMOTE, training various classification models, and evaluating their performance. Additionally, it explores the use of Principal Component Analysis (PCA) for dimensionality reduction.
